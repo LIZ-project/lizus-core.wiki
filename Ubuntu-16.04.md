@@ -41,19 +41,17 @@ Now it’s time to compile the daemon on your own. You'll need to create a SWAP 
 `https://github.com/LIZ-project/lizus-core/`
 OR updating an existing LIZ
 
-cd LIZ && git pull
+`cd LIZ && git pull`
 
-Compiling the source
+### Compiling the source
 
-cd LIZ
+`cd lizus`
 
 `cd lizus-core/src`
 
 `chmod 755 leveldb/*`
 
 `make -f makefile.unix`
-
-`make`
 
 
 ## Running the Daemon the first time
@@ -62,4 +60,4 @@ Running the Daemon the first time will help us to create the basic folder struct
 
 IMPORTANT: The path is different for the ones who compiled on there own and the ones who downloaded the precompiled files!
 
-/root/LIZ/src/lizud -daemon
+/root/lizus/src/lizud -daemon
