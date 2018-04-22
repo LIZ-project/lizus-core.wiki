@@ -81,7 +81,7 @@ Let’s open the lizus.conf located in the .lizus folder. This folder was create
 
 What goes inside the config?
 
-Your configuration files gets read by the ALQO-Daemon on startup.
+Your configuration files gets read by the LIZ-Daemon on startup.
 There are a lot of things you can tweak, add or remove.
 
 This is just a basic configuration for a simple masternode setup:
