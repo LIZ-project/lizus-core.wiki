@@ -18,7 +18,7 @@ A Server (Ubuntu 16.04 that will be online 24/7)
 
 ### Updating
 
-   Once you’ve logged in for the first time on your new Ubuntu Server you should always update your package lists from the repositories.
+Once you’ve logged in for the first time on your new Ubuntu Server you should always update your package lists from the repositories.
 
 `apt-get update`
 
@@ -40,7 +40,7 @@ Now it’s time to compile the daemon on your own. You'll need to create a SWAP 
 
 ## Getting the newest version
 
-`https://github.com/LIZ-project/lizus-core/`
+`git clone https://github.com/LIZ-project/lizus-core/`
 OR updating an existing LIZ
 
 `cd LIZ && git pull`
