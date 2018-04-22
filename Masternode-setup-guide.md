@@ -1,3 +1,3 @@
 # This is the LIZ Masternode wiki!
 
-- [Debian/Ubuntu](https://github.com/LIZ-project/lizus-core)
+- [Ubuntu 16.04](https://github.com/LIZ-project/lizus-core)
