@@ -186,7 +186,7 @@ As written in the step where we’ve created the privkey, we need to add that to
 
 After adding the “masternodeprivkey” in we want to start the daemon.
 
-/root/ALQO/src/lizusd -daemon
+/root/lizus/src/lizusd -daemon
 
 
 The daemon should start minimzed. You’ll only see a message like this:
