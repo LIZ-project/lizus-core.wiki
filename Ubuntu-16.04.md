@@ -149,11 +149,11 @@ The list contains a longer number (transaction ID) and a following number.
 
 Save both of these somewhere for the next step.
 
-### Local configs
+## Local configs
 
 We are almost there. Just a few lines to edit and we are able to start our masternode.
 
-lizus.conf
+### lizus.conf
 
 Open your local lizus.conf (You can find it in your appdata/roaming/lizus folder).
 
