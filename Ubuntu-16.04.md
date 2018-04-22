@@ -47,7 +47,6 @@ OR updating an existing LIZ
 
 ### Compiling the source
 
-`cd lizus`
 
 `cd lizus-core/src`
 
