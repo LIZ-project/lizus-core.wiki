@@ -60,7 +60,7 @@ OR updating an existing LIZ
 
 Running the Daemon the first time will help us to create the basic folder structure and to check for errors.
 
-`/root/lizus/src/lizud -daemon`
+`/root/lizus-core/src/lizud -daemon`
 
 
 ## Editing the configs
@@ -186,7 +186,7 @@ As written in the step where we’ve created the privkey, we need to add that to
 
 After adding the “masternodeprivkey” in we want to start the daemon.
 
-/root/lizus/src/lizusd -daemon
+/root/lizus-core/src/lizusd -daemon
 
 
 The daemon should start minimzed. You’ll only see a message like this:
