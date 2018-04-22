@@ -1,1 +1,1 @@
-Welcome to the lizus-core wiki!
+#Welcome to the lizus-core wiki!
