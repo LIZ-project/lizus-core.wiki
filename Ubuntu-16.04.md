@@ -1,4 +1,4 @@
-# LIZ Cold Masternode Setup  
+# **LIZ Cold Masternode Setup  **
 
 This guide provides instructions for deploying and starting a masternode on the LIZ network. 
 
@@ -6,10 +6,12 @@ This guide is a temporary guide and will be updated as soon as the new wallet is
 
 ## Basic Requirements
 
-    10.001 LIZ
-    A main wallet (We’ll use the Windows Wallet)
-    A Server (Ubuntu 16.04 that will be online 24/7)
-    (OPTIONAL) WinSCP (https://winscp.net/eng/download.php)
+```shell
+10.001 LIZ
+A main wallet (We’ll use the Windows Wallet)
+A Server (Ubuntu 16.04 that will be online 24/7)
+(OPTIONAL) WinSCP (https://winscp.net/eng/download.php)
+```
 
 
 # Getting the Ubuntu Server ready
@@ -84,19 +86,21 @@ There are a lot of things you can tweak, add or remove.
 
 This is just a basic configuration for a simple masternode setup:
 
-   rpcuser={CHOOSE A RANDOM USER}
-
-   rpcpassword={CHOOSE A RANDOM PASSWORD}
-   rpcallowip=127.0.0.1
-   listen=1
-   server=1
-   daemon=1
-   logtimestamps=1
-   maxconnections=256
-   masternode=1
-   externalip={YOUR SERVER IP}
-   bind={YOUR SERVER IP}
-   masternodeaddr={YOUR SERVER IP}
-   masternodeprivkey={YOURPRIVKEY - WE WILL GET THAT LATER}
+```shell
+rpcuser={CHOOSE A RANDOM USER} 
+rpcpassword={CHOOSE A RANDOM PASSWORD} 
+rpcallowip=127.0.0.1 
+listen=1 
+server=1 
+daemon=1 
+logtimestamps=1 
+maxconnections=256 
+masternode=1 
+externalip={YOUR SERVER IP} 
+bind={YOUR SERVER IP} 
+masternodeaddr={YOUR SERVER IP} 
+masternodeprivkey={YOURPRIVKEY - WE WILL GET THAT LATER}
+```
 
 Save the config and let’s get over to the main-wallet.
+
