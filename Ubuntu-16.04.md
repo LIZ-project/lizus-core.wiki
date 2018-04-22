@@ -85,6 +85,7 @@ There are a lot of things you can tweak, add or remove.
 This is just a basic configuration for a simple masternode setup:
 
    rpcuser={CHOOSE A RANDOM USER}
+
    rpcpassword={CHOOSE A RANDOM PASSWORD}
    rpcallowip=127.0.0.1
    listen=1
