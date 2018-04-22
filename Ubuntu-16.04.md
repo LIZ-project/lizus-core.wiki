@@ -16,12 +16,11 @@ This guide is a temporary guide and will be updated as soon as the new wallet is
 
 Updating
 
-   Once you’ve logged in for the first time on your new Ubuntu Server you should always update your package lists from the       
-   repositories.
+   Once you’ve logged in for the first time on your new Ubuntu Server you should always update your package lists from the repositories.
 
 `apt-get update`
 
-Installing needed libraries
+## Installing needed libraries
 
 The LIZ Daemon needs some basic libraries in order to run.
 Let’s get them:
