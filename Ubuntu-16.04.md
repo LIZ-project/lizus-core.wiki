@@ -58,6 +58,20 @@ OR updating an existing LIZ
 
 Running the Daemon the first time will help us to create the basic folder structure and to check for errors.
 
-IMPORTANT: The path is different for the ones who compiled on there own and the ones who downloaded the precompiled files!
+`/root/lizus/src/lizud -daemon`
 
-/root/lizus/src/lizud -daemon
+
+## Editing the configs
+
+Once you’ve run the Daemon for the first time - it will show you to setup a rpcuser and rpcpassword and close right after it - it has also created the folder structure where the blockchain and all config files are going to be.
+We want to edit those files now slightly but we’ll come back later for the finishing touch.
+
+The easiest way is to use WinSCP to edit your conf-files. If you are somehow don’t want to use WinSCP follow these steps:
+
+`apt-get install nano`
+
+Nano is a great console-based text-editor.
+
+nano /root/.lizus/lizus.conf
+
+Let’s open the lizus.conf located in the .lizus folder. This folder was created by the daemon on the first run!
