@@ -1,4 +1,4 @@
-# LIZ Masternode Guide   
+# LIZ Cold Masternode Setup  
 
 This guide provides instructions for deploying and starting a masternode on the LIZ network. 
 
