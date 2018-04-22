@@ -14,7 +14,7 @@ This guide is a temporary guide and will be updated as soon as the new wallet is
 
 ## Getting the Ubuntu Server ready
 
-Updating
+### Updating
 
    Once you’ve logged in for the first time on your new Ubuntu Server you should always update your package lists from the repositories.
 
