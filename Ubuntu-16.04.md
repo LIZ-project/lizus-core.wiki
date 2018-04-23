@@ -169,11 +169,11 @@ rpcpassword={CHOOSE A RANDOM PASSWORD}
 
 Open your local masternode.conf (You can find it right where the lizusd.conf file is)
 
-`{YOURMASTERNODENAME} {YOURIP}:55500 {YOURMASTERNODEPRIVKEY} {TRANSACTIONID} {TRANSACTION_FOLLOW_ID}`
+`{YOURMASTERNODENAME} {YOURIP}:19700 {YOURMASTERNODEPRIVKEY} {TRANSACTIONID} {TRANSACTION_FOLLOW_ID}`
 
 which should result in something like that:
 
-`MN_01 1.2.3.4:55500 7123456789abcdefgh 987654321dcba 1`
+`MN_01 1.2.3.4:19700 7123456789abcdefgh 987654321dcba 1`
 
 # Starting everything up
 
