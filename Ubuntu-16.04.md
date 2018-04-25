@@ -59,7 +59,7 @@ OR updating an existing LIZ
 
 Running the Daemon the first time will help us to create the basic folder structure and to check for errors.
 
-`/root/lizus-core/src/lizud -daemon`
+`/root/lizus-core/src/lizusd -daemon`
 
 
 ## Editing the configs
