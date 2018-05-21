@@ -27,7 +27,7 @@ Once you’ve logged in for the first time on your new Ubuntu Server you should 
 The LIZ Daemon needs some basic libraries in order to run.
 Let’s get them:
 
-`apt-get install git automake build-essential libtool autotools-dev autoconf pkg-config libssl-dev libboost-all-dev software-properties-common libevent-dev libgmp-dev`
+`apt-get -y install git build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils python3 autoconf make qt5-default libtool libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-program-options-dev libboost-test-dev libboost-thread-dev libboost-all-dev libminiupnpc-dev libzmq3-dev autoconf libboost-all-dev libssl-dev libprotobuf-dev protobuf-compiler libqt4-dev libqrencode-dev libtool libdb5.3++ unzip libgmp-dev software-properties-common libgmp-dev`
 
 `add-apt-repository ppa:bitcoin/bitcoin`
 
