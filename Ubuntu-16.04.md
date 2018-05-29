@@ -45,6 +45,15 @@ Let’s get them:
 `sudo swapon /swapfile`
 
 
+### Making it permanent
+
+`sudo nano /etc/fstab`
+
+At the bottom of the file, you need to add a line that will tell the operating system to automatically use the file you created:
+
+`/swapfile none swap sw 0 0`
+
+
 # Compiling the Daemon
 
 Now it’s time to compile the daemon on your own. You'll need to create a SWAP file if your server is running with less than 1Gb of RAM. 
