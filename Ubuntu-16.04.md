@@ -34,6 +34,14 @@ Let’s get them:
 `apt-get update && apt-get install libdb4.8-dev libdb4.8++-dev libminiupnpc-dev`
 
 
+### Creating a SWAP file
+
+sudo fallocate -l 2G /swapfile
+sudo chmod 600 /swapfile
+sudo mkswap /swapfile
+sudo swapon /swapfile
+
+
 # Compiling the Daemon
 
 Now it’s time to compile the daemon on your own. You'll need to create a SWAP file if your server is running with less than 1Gb of RAM. 
