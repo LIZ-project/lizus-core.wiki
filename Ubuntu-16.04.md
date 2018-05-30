@@ -63,7 +63,7 @@ Now it’s time to compile the daemon on your own. You'll need to create a SWAP 
 `git clone https://github.com/LIZ-project/lizus-core/`
 OR updating an existing LIZ
 
-`cd LIZ && git pull`
+`cd lizus-core && git pull`
 
 ### Compiling the source
 
