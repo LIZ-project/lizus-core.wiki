@@ -68,7 +68,7 @@ OR updating an existing LIZ
 ### Compiling the source
 
 
-`cd lizus-core/src`
+`cd src`
 
 `chmod 755 leveldb/*`
 
